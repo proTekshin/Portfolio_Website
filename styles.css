@@ -1,0 +1,442 @@
+/* -------------------- IMPORTED FONTS -------------------------------------- */
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,700;1,400&family=Racing+Sans+One&display=swap');
+
+/* http://meyerweb.com/eric/tools/css/reset/ 
+   v2.0 | 20110126
+   License: none (public domain)
+*/
+
+html, body, div, span, applet, object, iframe,
+h1, h2, h3, h4, h5, h6, p, blockquote, pre,
+a, abbr, acronym, address, big, cite, code,
+del, dfn, em, img, ins, kbd, q, s, samp,
+small, strike, strong, sub, sup, tt, var,
+b, u, i, center,
+dl, dt, dd, ol, ul, li,
+fieldset, form, label, legend,
+table, caption, tbody, tfoot, thead, tr, th, td,
+article, aside, canvas, details, embed, 
+figure, figcaption, footer, header, hgroup, 
+menu, nav, output, ruby, section, summary,
+time, mark, audio, video {
+	margin: 0;
+	padding: 0;
+	border: 0;
+	font-size: 100%;
+	font: inherit;
+	vertical-align: baseline;
+}
+/* HTML5 display-role reset for older browsers */
+article, aside, details, figcaption, figure, 
+footer, header, hgroup, menu, nav, section {
+	display: block;
+}
+body {
+	line-height: 1;
+}
+ol, ul {
+	list-style: none;
+}
+blockquote, q {
+	quotes: none;
+}
+blockquote:before, blockquote:after,
+q:before, q:after {
+	content: '';
+	content: none;
+}
+table {
+	border-collapse: collapse;
+	border-spacing: 0;
+}
+:root {
+    --nav-height: 52px;
+    
+    --lightgrey: #ebebeb;
+    --midgrey: #979797;
+    --darkgrey: #626262;
+    --black: #222222;
+    --blue: #2b56a6;
+    --red: #d02128;
+    --orangered: #ef4137;
+     
+}
+header {
+    /* width: 100vw; */
+    /* background-color: chartreuse; */
+    /* background-color: rgba(0, 0, 0, 0.4); */
+    background-color: var(--lightgrey);
+
+    /* height: 3.5em; */
+    /* height: 7em; */
+    /* height: 56px; */
+    height: var(--nav-height);
+    /* border-radius: 15px; */
+    display: flex;
+    align-items: center;
+    /* position: fixed; */
+    /* position: sticky; */
+}
+
+header > nav {
+    /* display: flex; */
+    /* position: sticky; */
+}
+
+header>nav>ul {
+    width: 98vw;
+    /* width: 1280px; */
+    display: flex;
+    /* background-color: blueviolet; */
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+#about-work {
+    display: flex;
+    width: 380px;
+    justify-content: space-evenly;
+    align-items: center;
+    /* background-color: cadetblue; */
+}
+
+#name-role {
+    display: flex;
+    width: 350px;
+    justify-content: space-between;
+    align-items: center;
+    /* background-color: tomato; */
+    /* gap: 1rem; */
+}
+
+#role {
+    font-size: 32px;
+    font-family: "Racing Sans One", sans-serif;
+    /* font-family: sans-serif; */
+    font-style: italic;
+    font-weight: 400;
+    color: var(--darkgrey);
+    /* padding-left: 2rem; */
+}
+
+li a {
+    /* font-family: "Montserrat", serif; */
+    /* font-family: "Bebas Neue", serif; */
+    /* font-weight: 700; */
+    /* list-style-type: none; */
+    text-decoration: none;
+    color: #2b56a6;
+}
+
+header>nav>ul>li {
+    /* display: flex; */
+    /* text-align: center; */
+    /* background-color: brown; */
+
+    /* justify-content: center; */
+    /* align-items: center; */
+}
+
+.menu-option {
+    font-family: "Montserrat", serif;
+    /* font-family: "Bebas Neue", serif; */
+    font-weight: 700;
+    color: #222222;
+}
+
+#golden-slogan {
+    /* background-color: cornflowerblue; */
+    padding-left: 3rem;
+    padding-right: 1.5rem;
+}
+
+#golden-bolt {
+    /* background-color: blue; */
+    /* position: relative; */
+    /* left: 30px; */
+
+    /* margin-left: auto; */
+    /* margin-right: auto; */
+}
+
+#contact-email {
+    /* background-color: aqua; */
+    display: flex;
+    flex-direction: column;
+    /* padding-top: 100px; */
+    position: relative;
+    top: 170px;
+    left: 160px;
+}
+
+#contact-email p:nth-of-type(1) {
+    font-family: sans-serif;
+    font-weight: 300;
+}
+
+#contact-email p:nth-of-type(2) {
+    padding-left: 2rem;
+}
+
+footer {
+    /* width: 100vw; */
+    /* background-color: springgreen; */
+    background-color: var(--lightgrey);
+    height: 8em;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+section {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+#home {
+    height: calc(100vh - var(--nav-height));
+    display: flex;
+    align-items: center;
+    justify-content: start;
+    /* background-color: burlywood; */
+}
+
+#positioning-statement {
+    display: flex;
+    flex-direction: column;
+    /* border-top: 1px solid #222222; */
+    /* box-shadow: inset 0 36px 36px -36px rgba(0, 0, 0, 0.5); */
+    /* border-bottom: 1px solid #222222; */
+}
+
+hr {
+    /* color: #222222; */
+    /* border: 12px; */
+    width: 100%;
+    border: 0;
+    height: 36px;
+    box-shadow: inset 0 36px 36px -36px rgba(0, 0, 0, 0.5);
+
+
+    /* border: 0; */
+    /* height: 12px; */
+    /* box-shadow: 0 10px 10px -10px #333; */
+
+    position: relative;
+    /* top: 2%; */
+    top: -29%;
+}
+
+hr#hr-2 {
+    width: 100%;
+    border: 0;
+    height: 36px;
+    box-shadow: inset 0 -36px 36px -36px rgba(0, 0, 0, 0.5);
+
+
+    /* border: 0; */
+    /* height: 12px; */
+    /* box-shadow: 0 10px 10px -10px #333; */
+
+    position: relative;
+    /* top: 2%; */
+    top: 29%;
+}
+
+section#about {
+    display: flex;
+    /* flex-direction: column; */
+    justify-content: center;
+    align-items: center;
+    gap: 3rem;
+}
+
+section#work {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+
+#work-header {
+    display: flex;
+    width: 76vw;
+    /* background-color: chocolate; */
+    gap: 1.25rem;
+}
+
+#work-header-title {
+    width: 350px;
+    /* background-color: blue; */
+}
+
+#work-header-title span {
+    padding-left: 124px;
+    /* color: #222222; */
+    font-family: serif;
+}
+
+#work-header p {
+    max-width: 712px;
+    /* width: 90%; */
+    /* background-color: aqua; */
+    color: #222222;
+    font-family: serif;
+}
+
+#cs-container {
+    display: flex;
+    /* justify-content: space-between; */
+    gap: 1.25rem;
+
+}
+
+#about-text {
+    max-width: 45vw;
+    min-width: 350px;
+    /* background-color: aquamarine; */
+    position: relative;
+    top: -18px;
+    bottom: auto;
+    max-height: 480px;
+
+}
+
+.cs-text {
+    display: flex;
+    /* flex-direction: row; */
+    justify-content: space-between;
+    padding-left: 4px;
+    padding-right: 8px;
+    /* color: #222222; */
+}
+
+img {
+    border-radius: 3px;
+}
+
+.cs-caption-title,
+.cs-caption-date {
+    font-family: serif;
+    /* color: #222222; */
+    /* color: #979797; */
+    color: var(--midgrey);
+    font-size: 16px;
+}
+
+table {
+    /* max-width: 680px; */
+    width: 45vw;
+    border-collapse: collapse;
+}
+
+td {
+    border-top: 1px solid var(--black);
+    border-bottom: 1px solid var(--black);
+    padding: 12px;
+    text-align: left;
+    font-family: serif;
+    font-size: 16px;
+}
+
+td:nth-child(3) {
+    text-align: right;
+}
+
+td:nth-child(1) {
+    font-weight: 600;
+}
+
+#experience-container {
+    width: 74vw;
+    /* background-color: aquamarine; */
+    display: flex;
+    justify-content: space-between;
+    /* align-items: center; */
+}
+
+#experience-header {
+    /* background-color: crimson; */
+    display: flex;
+    flex-direction: column;
+    align-items: start;
+    width: 45vw;
+}
+
+#experience-header span {
+    padding-left: 63px;
+}
+
+.cs-header {
+    display: flex;
+    flex-direction: column;
+    /* justify-content: space-evenly; */
+}
+
+.cs-title {
+    /* margin-bottom: 40px; */
+    /* background-color: rgb(98, 98, 250); */
+    padding-bottom: 4em;
+}
+
+.cs-body-container {
+    display: flex;
+    flex-direction: column;
+    width: 74vw;
+    height: 100vh;
+    /* background-color: blueviolet; */
+    justify-content: space-evenly;
+    
+
+}
+
+.cs-body-subsection {
+    display: flex;
+}
+
+.cs-body-subsection h2 {
+    min-width: 350px;
+    /* background-color: turquoise; */
+}
+
+p {
+    font-size: 20px;
+    font-family: serif;
+    color: #222222;
+}
+
+span {
+    /* color: goldenrod; */
+    color: var(--orangered);
+}
+
+#copyright-p {
+    font-size: 12px;
+}
+
+h1, h2 {
+    font-family: "Bebas Neue", serif;
+    color: var(--black);
+}
+
+h1 {
+    font-size: 48px;
+}
+
+h2 {
+    font-size: 36px;
+}
+
+#footer-logo {
+    display: flex;
+    /* justify-content: center; */
+    align-items: center;
+}
+
+/* #github-link {} */
+
+/* #linkedin-link {} */
+

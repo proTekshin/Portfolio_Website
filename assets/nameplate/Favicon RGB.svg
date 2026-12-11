@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 251.92 254.71">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2955a6;
+        font-family: Athelas-Bold, Athelas;
+        font-size: 193.17px;
+        font-weight: 700;
+      }
+
+      .cls-2 {
+        fill: #ef4137;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+
+      .cls-4 {
+        letter-spacing: -.03em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <rect class="cls-2" width="251.92" height="253.43"/>
+    <text class="cls-1" transform="translate(30.12 170.87) scale(.98 1)"><tspan class="cls-4" x="0" y="0">J</tspan><tspan class="cls-3" x="61.62" y="0">G</tspan></text>
+  </g>
+</svg>

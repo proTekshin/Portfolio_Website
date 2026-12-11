@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_2" data-name="Layer 2" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 131.68 54.96">
+  <defs>
+    <style>
+      .cls-1 {
+        fill: #2955a6;
+        font-family: Athelas-Bold, Athelas;
+        font-size: 27.24px;
+        font-weight: 700;
+        stroke: #d02027;
+        stroke-miterlimit: 10;
+        stroke-width: .25px;
+      }
+
+      .cls-2 {
+        letter-spacing: -.07em;
+      }
+
+      .cls-3 {
+        letter-spacing: -.02em;
+      }
+    </style>
+  </defs>
+  <g id="Layer_1-2" data-name="Layer 1">
+    <text class="cls-1" transform="translate(.12 22.59)"><tspan class="cls-2" x="0" y="0">J</tspan><tspan class="cls-3" x="7.73" y="0">ames </tspan><tspan class="cls-3"><tspan x="0" y="20.43" xml:space="preserve"> Goodspeed</tspan></tspan></text>
+  </g>
+</svg>
