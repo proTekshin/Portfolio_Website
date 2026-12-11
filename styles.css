@@ -1,6 +1,7 @@
 /* -------------------- IMPORTED FONTS -------------------------------------- */
 @import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:ital,wght@0,400;0,700;1,400&family=Racing+Sans+One&display=swap');
 
+/* -------------------- CSS RESET -------------------------------------------- */
 /* http://meyerweb.com/eric/tools/css/reset/ 
    v2.0 | 20110126
    License: none (public domain)
@@ -49,9 +50,9 @@ table {
 	border-collapse: collapse;
 	border-spacing: 0;
 }
+/* -------------------- ROOT VARIABLES --------------------------------------- */
 :root {
     --nav-height: 52px;
-    
     --lightgrey: #ebebeb;
     --midgrey: #979797;
     --darkgrey: #626262;
@@ -61,6 +62,7 @@ table {
     --orangered: #ef4137;
      
 }
+/* --------------------GLOBAL STYLES (desktop first) -------------------- */
 header {
     /* width: 100vw; */
     /* background-color: chartreuse; */
@@ -74,7 +76,7 @@ header {
     /* border-radius: 15px; */
     display: flex;
     align-items: center;
-    /* position: fixed; */
+    position: fixed;
     /* position: sticky; */
 }
 
@@ -84,7 +86,7 @@ header > nav {
 }
 
 header>nav>ul {
-    width: 98vw;
+    width: 100vw;
     /* width: 1280px; */
     display: flex;
     /* background-color: blueviolet; */
@@ -150,13 +152,15 @@ header>nav>ul>li {
     padding-right: 1.5rem;
 }
 
-#golden-bolt {
+#golden-bolt > img {
     /* background-color: blue; */
     /* position: relative; */
     /* left: 30px; */
-
     /* margin-left: auto; */
     /* margin-right: auto; */
+    max-width: 100%;
+    height: auto;
+    /* min-width: 350px; */
 }
 
 #contact-email {
@@ -197,7 +201,7 @@ section {
 }
 
 #home {
-    height: calc(100vh - var(--nav-height));
+    /* height: calc(100vh - var(--nav-height)); */
     display: flex;
     align-items: center;
     justify-content: start;
@@ -440,3 +444,81 @@ h2 {
 
 /* #linkedin-link {} */
 
+/* -------------------- MEDIA QUERY (tablet/medium) -------------------------- */
+@media (max-width: 768px) {
+    #home {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #work-header-title {
+        display: flex;
+        flex-direction: column;
+    }
+
+    #work-header {
+        display: flex;
+        flex-direction: column;
+        padding-bottom: 2rem;
+    }
+
+    #cs-container {
+        display: flex;
+        flex-direction: column;
+    }
+    
+    section {
+        height: auto;
+        min-height: 100vh;
+        padding: 60px 20px;
+    }
+
+    section#about {
+        display: flex;
+        flex-direction: column-reverse;
+        /* justify-content: center; */
+        /* align-items: center; */
+        /* gap: 3rem; */
+    }
+
+    #experience-container {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    }
+
+    #experience-header {
+        padding-bottom: 2rem;
+    }
+
+    #golden-slogan {
+        position: absolute;
+        left: 30px;
+        top: 121px;
+    }
+
+    #contact-email {
+        /* position: relative; */
+        position: absolute;
+        left: 70%;
+        top: 90%;
+        /* top: 150px; */
+    }
+
+    .cs-body-subsection {
+        display: flex;
+        flex-direction: column;
+    }
+
+    .cs-header img,
+    #cs3-final-img img {
+        width: 100%;
+        height: auto;
+    }
+}
+
+/* -------------------- MEDIA QUERY (mobile/small) --------------------------- */
+@media (max-width: 480px) {
+    
+}
