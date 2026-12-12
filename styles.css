@@ -111,13 +111,17 @@ header>nav>ul {
     /* gap: 1rem; */
 }
 
+/* #name-role li a { */
+
+/* } */
+
 #role {
     font-size: 32px;
     font-family: "Racing Sans One", sans-serif;
     /* font-family: sans-serif; */
     font-style: italic;
     font-weight: 400;
-    color: var(--darkgrey);
+    color: var(--midgrey);
     /* padding-left: 2rem; */
 }
 
@@ -169,8 +173,10 @@ header>nav>ul>li {
     flex-direction: column;
     /* padding-top: 100px; */
     position: relative;
-    top: 170px;
-    left: 160px;
+    /* top: 170px; */
+    top: 24%;
+    left: 15%;
+    /* left: 160px; */
 }
 
 #contact-email p:nth-of-type(1) {
@@ -205,6 +211,8 @@ section {
     display: flex;
     align-items: center;
     justify-content: start;
+    width: 90%;
+    /* max-width: 1000px; */
     /* background-color: burlywood; */
 }
 
@@ -444,11 +452,17 @@ h2 {
 
 /* #linkedin-link {} */
 
+.hamburger-menu {
+    border: none;
+    display: none;
+}
+
 /* -------------------- MEDIA QUERY (tablet/medium) -------------------------- */
 @media (max-width: 768px) {
     #home {
         display: flex;
         flex-direction: column;
+        width: 100vw;
     }
 
     #work-header-title {
@@ -469,8 +483,8 @@ h2 {
     
     section {
         height: auto;
-        min-height: 100vh;
-        padding: 60px 20px;
+        /* min-height: 100vh; */
+        /* padding: 60px 20px; */
     }
 
     section#about {
@@ -499,10 +513,11 @@ h2 {
     }
 
     #contact-email {
-        /* position: relative; */
-        position: absolute;
-        left: 70%;
-        top: 90%;
+        position: relative;
+        /* position: absolute; */
+        right: 34%;
+        top: 20%;
+        /* padding-left: 0; */
         /* top: 150px; */
     }
 
@@ -520,5 +535,94 @@ h2 {
 
 /* -------------------- MEDIA QUERY (mobile/small) --------------------------- */
 @media (max-width: 480px) {
-    
+    #about-work {
+        display: none;
+    }
+
+    section {
+        height: auto;
+        min-height: 100vh;
+        padding: 0px 6px;
+        /* padding-bottom: 0; */
+    }
+
+    #golden-slogan {
+        position: absolute;
+        left: -2%;
+        top: 172px;
+        /* bottom: 40%; */
+        z-index: 100;
+    }
+
+    #golden-bolt {
+        position: absolute;
+        top: 18%;
+        z-index: 95;
+    }
+
+    #role {
+        /* font-size: smaller; */
+        font-size: 24px;
+        position: relative;
+        /* bottom: 56px; */
+        right: 15%;
+    }
+
+    .cs-body {
+        /* height: auto; */
+
+        /* min-height: 100vh; */
+    }
+
+    .cs-body-container {
+        /* padding-bottom: 120px; */
+    }
+
+    .hamburger-menu {
+        display: flex;
+        position: absolute;
+        top: 2px;
+        right: 2px;
+    }
+
+    #about-work {
+        display: none;
+        flex-direction: column;
+        position: absolute;
+        width: 100%;
+        top: 54px;
+        left: 0;
+        background-color: var(--lightgrey);
+        opacity: 0;
+        transform: translateY(-12px);
+        visibility: hidden;
+        transition: opacity 0.5s ease, transform 0.5s ease, visibility 0.5s;
+        display: flex;
+        gap: 16px;
+        padding: 8px;
+        z-index: 91;
+    }
+
+    #about-work.active {
+        display: flex;
+        opacity: 1;
+        transform: translateY(0);
+        visibility: visible;
+    }
+
+    #contact-email {
+        /* position: relative; */
+        
+        position: absolute;
+        top: 82%;
+        /* bottom: 50%; */
+
+        /* top: -14%; */
+        left: 64%;
+        z-index: 101;
+    }   
+
+    #work {
+        padding-bottom: 3rem;
+    }
 }
