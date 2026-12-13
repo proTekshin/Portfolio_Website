@@ -35,9 +35,18 @@
             <div id="golden-bolt">
                 <img src="assets/images/gold-bolt.jpeg" alt="Golden lightning bolt.">
             </div>
-            <div id="contact-email">
-                <p>CONTACT</p>
-                <p>@email</p>
+            <div id="contact-email" class="email-wrapper">
+                <a href="#contact"
+                    class="protected-email"
+                    data-user="gspeedj20"
+                    data-domain="gmail.com"
+                    aria-label="Send an email"
+                    onclick="openEmail(this)">
+                    <p>CONTACT</p>
+                    <p>@email</p>
+                </a>
+                <!-- onclick="this.href='mailto:' + this.dataset.user + '@' + this.dataset.domain" -->
+                <button type="button" class="copy-btn" onclick="copyEmail(this)">Copy</button>
             </div>
         </section>
         <section id="positioning-statement">
