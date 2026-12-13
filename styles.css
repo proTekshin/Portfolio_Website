@@ -61,6 +61,30 @@ table {
     --red: #d02128;
     --orangered: #ef4137;
      
+      /* Light Theme Defaults */
+    --link-color: #2563eb;
+    --btn-bg: #f3f4f6;
+    --btn-hover: #e5e7eb;
+    --btn-border: #d1d5db;
+    --btn-icon: #4b5563;
+    --success-bg: #d1fae5;
+    --success-border: #6ee7b7;
+    --success-icon: #059669;
+
+    /* /////////////////////////// */
+    /* Dark Theme */
+    /*     
+    body.dark-theme {
+    --link-color: #60a5fa;
+    --btn-bg: #1f2937;
+    --btn-hover: #374151;
+    --btn-border: #4b5563;
+    --btn-icon: #d1d5db;
+    --success-bg: #064e3b;
+    --success-border: #059669;
+    --success-icon: #34d399;
+    }
+    */
 }
 /* --------------------GLOBAL STYLES (desktop first) -------------------- */
 header {
@@ -522,30 +546,71 @@ h2 {
 } */
 
 .copy-btn {
-    padding: 4px 10px;
-    font-size: 0.85rem;
+    /* padding: 4px 10px; */
+    /* font-size: 0.85rem; */
     /* color: #374151; */
-    color: var(--blue);
-    background-color: #f3f4f6;
+    /* color: var(--blue); */
+    /* background-color: #f3f4f6; */
     /* border: 1px solid #d1d5db; */
-    border: .5px solid var(--blue);
+    /* border: .5px solid var(--blue); */
     /* border-radius: 6px; */
-    border-radius: 4px;
+    /* border-radius: 4px; */
+    /* cursor: pointer; */
+    /* transition: background-color 0.2s, color 0.2s; */
+
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    color: var(--btn-icon);
+    background-color: var(--btn-bg);
+    border: 1px solid var(--btn-border);
+    border-radius: 6px;
     cursor: pointer;
-    transition: background-color 0.2s, color 0.2s;
+    transition: all 0.2s ease;
 }
 
 .copy-btn:hover {
     /* background-color: #e5e7eb; */
-    background-color: var(--orangered);
-    color: var(--blue);
+
+    /* background-color: var(--orangered); */
+    /* color: var(--blue); */
+
+    background-color: var(--btn-hover);
 }
 
 .copy-btn.copied {
-    color: #065f46;
-    background-color: #d1fae5;
-    border-color: #6ee7b7;
+    /* color: #065f46; */
+    /* background-color: #d1fae5; */
+    /* border-color: #6ee7b7; */
+
+    color: var(--success-icon);
+    background-color: var(--success-bg);
+    border-color: var(--success-border);
 }
+
+.icon-check {
+    display: none;
+}
+
+.icon-check.active {
+    /* display: none; */
+    display: flex;
+    /* visibility: hidden; */
+}
+
+.icon-copy.active {
+    /* display: flex; */
+    display: flex;
+    /* visibility: visible; */
+}
+
+.icon-copy {
+    /* display: flex; */
+    display: none;
+    /* visibility: visible; */
+}
+
 /* -------------------- MEDIA QUERY (tablet/medium) -------------------------- */
 @media (max-width: 768px) {
     #home {
